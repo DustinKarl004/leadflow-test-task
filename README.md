@@ -33,6 +33,36 @@ Lukas
 
 ---
 
+## How to run
+
+**Requirements:**
+- Python 3.11+
+- [uv](https://github.com/astral-sh/uv) (fast Python package manager)
+- An Anthropic API key — get one at [console.anthropic.com](https://console.anthropic.com)
+
+**Setup:**
+
+```bash
+# Install uv if you don't have it
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Clone the repo and enter it
+cd leadflow-test-task
+
+# Create a .env file with your API key
+echo "ANTHROPIC_API_KEY=your-key-here" > .env
+
+# Install dependencies
+uv sync
+
+# Run the classifier
+uv run classify.py
+```
+
+The report is printed to the terminal and saved to `report.txt`.
+
+---
+
 ## Sample emails
 
 **1.**

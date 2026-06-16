@@ -1,0 +1,94 @@
+Email Classification Report
+============================================================
+
+────────────────────────────────────────────────────────────
+Email #1
+  From:     sandra.berger@gmx.de
+  Subject:  Frage zum Termin nächste Woche
+  Category: client_request
+  Draft:
+    Hallo Frau Berger, vielen Dank für Ihre Nachricht. Der Dienstag um 15 Uhr passt mir gut – ich freue mich auf unser Gespräch. Bis dann!
+
+────────────────────────────────────────────────────────────
+Email #2
+  From:     billing@notion.so
+  Subject:  Your Notion invoice is ready
+  Category: invoice_bookkeeping
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #3
+  From:     newsletter@t3n.de
+  Subject:  Die 10 wichtigsten KI-Tools im Juni
+  Category: newsletter_marketing
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #4 🔒 LOCKED
+  From:     dr.hoffmann@praxis-hoffmann.de
+  Subject:  Ihre Laborergebnisse
+  Category: sensitive_health
+  Lock reason: Die E-Mail enthält medizinische Informationen (Laborergebnisse, Blutwerte, Diagnose) und fällt damit unter den Schutz sensibler Gesundheitsdaten.
+  Draft: [not generated — sensitive content]
+
+────────────────────────────────────────────────────────────
+Email #5
+  From:     m.schulz@steuerkanzlei-schulz.de
+  Subject:  Unterlagen für die Steuererklärung 2025
+  Category: invoice_bookkeeping
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #6
+  From:     thomas.weber@weber-bau.de
+  Subject:  Angebot für das Projekt
+  Category: client_request
+  Draft:
+    Guten Tag Herr Weber, vielen Dank für Ihre Anfrage! Ich freue mich über Ihr Interesse an meinen Beratungsleistungen und erstelle Ihnen gerne ein individuelles Angebot. Um Ihnen ein passgenaues Angebot zusenden zu können, würde ich mich über einige weitere Informationen zu Ihrem Projekt freuen – könnten wir dazu einen kurzen Telefontermin vereinbaren?
+
+────────────────────────────────────────────────────────────
+Email #7
+  From:     info@fitnessfirst.de
+  Subject:  30% Rabatt nur diese Woche
+  Category: newsletter_marketing
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #8 🔒 LOCKED
+  From:     rechtsanwalt@kanzlei-meier.de
+  Subject:  Vertraulich, Ihre Scheidungssache
+  Category: sensitive_legal
+  Lock reason: Die E-Mail enthält hochpersönliche rechtliche Inhalte bezüglich eines Scheidungsverfahrens und ist daher aus Datenschutzgründen gesperrt.
+  Draft: [not generated — sensitive content]
+
+────────────────────────────────────────────────────────────
+Email #9
+  From:     julia.k@gmail.com
+  Subject:  Kaffee nächste Woche?
+  Category: personal
+  Draft:
+    Hey Julia, wie schön von dir zu hören! Nächste Woche passt mir gut – wie wäre es zum Beispiel Mittwoch oder Donnerstag? Ich freue mich schon auf unser Treffen!
+
+────────────────────────────────────────────────────────────
+Email #10
+  From:     accounts@aws.amazon.com
+  Subject:  Your AWS bill for May
+  Category: invoice_bookkeeping
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #11
+  From:     unknown-sender-92@mail.ru
+  Subject:  Re: your package delivery
+  Category: spam_suspicious
+  Draft: [none]
+
+────────────────────────────────────────────────────────────
+Email #12
+  From:     petra.lang@lang-consulting.de
+  Subject:  (no subject)
+  Category: unclear
+  Draft: [none]
+
+============================================================
+Done. No emails were sent.
